@@ -101,7 +101,7 @@ Open the command palette and type *matrix*, *callout* or *mermaid* to insert rea
 My Vault/
 ├── Welcome.md
 ├── Projects/Roadmap.md
-├── Journal/2026-01-01.md        # daily notes (folder configurable)
+├── Journal/1987-07-27.md        # daily notes (folder configurable)
 ├── Templates/Daily.md           # templates (folder configurable)
 ├── attachments/                 # pasted images
 └── .cairn/history/…             # automatic version snapshots (hidden)
