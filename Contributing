@@ -1,0 +1,51 @@
+# Contributing
+
+Contributions to Cairn are welcome! Whether you want to report a bug, suggest a feature, improve documentation, or contribute code, your help is appreciated.
+
+## How to Contribute
+
+There are several ways to contribute to Cairn:
+
+- **Report bugs** — If you encounter an issue, open a GitHub Issue and describe the problem.
+- **Suggest features** — Share ideas that could make Cairn more useful.
+- **Improve documentation** — Help make the project easier to understand and use.
+- **Submit code** — Fix bugs, improve existing functionality, or introduce new features.
+
+## Submitting Changes
+
+1. Fork the [Cairn repository](https://github.com/megaworld12345/Cairn).
+2. Create a new branch for your changes.
+3. Make your changes and test them.
+4. Commit your work with a clear and descriptive message.
+5. Open a Pull Request explaining what you changed and why.
+
+## Before Submitting a Pull Request
+
+Please make sure that:
+
+- Your changes are relevant to the project.
+- Existing functionality is not unintentionally broken.
+- Your code is clear and reasonably documented.
+- You provide details about any important changes.
+
+## Bug Reports and Feature Requests
+
+When opening an issue, please include as much relevant information as possible.
+
+For bug reports, describe:
+- What happened.
+- What you expected to happen.
+- Steps to reproduce the issue.
+- Your operating system and relevant environment details.
+
+## A Note About the Pre-release
+
+Cairn is currently in an early stage of development. Some features may be incomplete, and the project's structure and functionality may change.
+
+Constructive feedback, testing, and thoughtful contributions are especially valuable at this stage.
+
+## Thank You
+
+Every contribution, no matter how small, helps Cairn grow.
+
+Thank you for your interest in Cairn and for helping make it better!
