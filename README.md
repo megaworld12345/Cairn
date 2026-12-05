@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cairn-256.png" width="128" alt="Cairn logo">
+  <img src="cairn.png" width="128" alt="Cairn logo">
 </p>
 
 <h1 align="center">Cairn</h1>
