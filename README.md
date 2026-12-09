@@ -45,7 +45,9 @@ Your notes are plain `.md` files in a folder (a *vault*). Nothing is locked in: 
 **History and file management**
 - **History view**: every note grouped by Today / Yesterday / Previous 7 days / …, with hover buttons to rename or delete
 - **Version history** for each note: automatic snapshots, diff view, restore or delete any version
-- Rename (links in other notes are rewritten), duplicate, move (drag and drop), delete (to the system trash), multi-select
+- **Create from the file tree**: the New note / New folder buttons (or right-click → New note) add a row where you type the name. Enter creates it, Esc cancels. Type `Projects/Ideas/Plan` to create nested folders and the note in one step; the `.md` extension is optional
+- ⋯ menu in the Files view: new note from a template, expand / collapse all, sort files (name or modified date), refresh, show in file manager
+- Rename in place with `F2` (links in other notes are rewritten), duplicate, move (drag and drop), delete (to the system trash), multi-select
 - Detects files changed outside Cairn and reloads them; atomic autosave
 
 **Vaults**
@@ -84,7 +86,7 @@ On first launch Cairn creates a sample vault in your home folder (`~/Cairn Vault
 | `Ctrl Shift H` | Version history | `Ctrl ,` | Settings |
 | `Ctrl O` | Vaults: open / create / switch | `Ctrl W` | Close tab |
 | `Ctrl B` / `Ctrl I` | Bold / italic | `Ctrl+click` | Follow `[[link]]` |
-| `Delete` | Delete selected note(s) | `F2` | Rename |
+| `Delete` | Delete selected note(s) | `F2` | Rename in place |
 
 ## Math and Markdown examples
 
@@ -193,14 +195,3 @@ Your API key is stored on this computer in the app settings (not encrypted); alt
 ## License
 
 [MIT](LICENSE) © megaworld12345 — project home: <https://github.com/megaworld12345/Cairn>
-
-
-with love
-
-````markdown
- CCC                
-C        ii         
-C     aa    rrr nnn 
-C    a a ii r   n  n
- CCC aaa ii r   n  n
-````
